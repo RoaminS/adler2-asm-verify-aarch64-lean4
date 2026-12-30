@@ -1,0 +1,5 @@
+module
+public import VcAdler2Asm.Adler32SliceProof
+public import VcAdler2Asm.ComputeSliceProof
+public import VcAdler2Asm.BugInjection
+public import VcAdler2Asm.NonVacuity

@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "lean_toolchain": "leanprover/lean4:v4.37.0",
+  "lake_build_rc": 0,
+  "audit_check_rc": 0,
+  "forbidden_hits": [],
+  "bad_axioms": {},
+  "axioms_by_theorem": {
+    "VcAdler2Asm.vc06_llvm_barrett_65521_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VcAdler2Asm.vc06_llvm_magic_div_22208_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VcAdler2Asm.vc06_adler32_slice_aarch64_ok": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VcAdler2Asm.vc06_adler2_compute_slice_aarch64_ok": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VcAdler2Asm.vc06_binary_bug_injection_and_wiki_cert": []
+  },
+  "elapsed_seconds": 5.84,
+  "upstream_crate": "oyvindln/adler2 v2.0.1 (89a031a0f42eeff31c70dc598b398cbf31f1680f)",
+  "asm_verify_repo": "https://github.com/google-deepmind/code-verification",
+  "asm_verify_release": "v0.6.0",
+  "asm_verify_rev": "76067a45825786c531918c8c0d7d53ee68f5d395",
+  "compiler": "rustc 1.98.1 (48a229cea) / LLVM 22.1.8 (-O2 -C target-feature=-neon)",
+  "binary_atoms_bytes": {
+    "adler32_slice": 740,
+    "adler2_compute_slice": 20
+  },
+  "proof_warnings": 0,
+  "full_build_jobs": 2328,
+  "barrett_vectors": 4105,
+  "magic64_vectors": 4104,
+  "ffi_vectors": 1024,
+  "mutants_caught": 4
+}

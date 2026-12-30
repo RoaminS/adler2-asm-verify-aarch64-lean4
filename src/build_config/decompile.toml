@@ -1,0 +1,16 @@
+base_dir = "../.."
+atoms = "VcAdler2Asm/Generated/Adler2Atoms.lean"
+out_dir = "VcAdler2Asm/Generated"
+v2 = true
+
+[[fn]]
+atom = "adler2_compute_slice"
+fn_name = "adler2ComputeSlice"
+out = "Adler2ComputeSliceDecomp.lean"
+ret = ["x0"]
+
+[[fn]]
+atom = "rNvCs3GHKI0D0HqD_6adler213adler32_slice"
+fn_name = "adler32Slice"
+out = "Adler32SliceDecomp.lean"
+ret = ["x0"]

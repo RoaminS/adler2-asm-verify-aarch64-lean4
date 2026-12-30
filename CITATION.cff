@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+type: software
+title: "AArch64 Machine-Code Verification of Compiled Rust `adler2` v2.0.1 via DeepMind `asm-verify` in Lean 4"
+authors:
+  - family-names: "Kocupyr"
+    given-names: "Romain"
+    orcid: "https://orcid.org/0009-0004-3798-8232"
+version: "v1.0.0"
+date-released: "2026-12-30"
+license: "Apache-2.0"
+repository-code: "https://github.com/RoaminS/adler2-asm-verify-aarch64-lean4"
+keywords:
+  - "Lean 4"
+  - "AArch64"
+  - "binary verification"
+  - "asm-verify"
+  - "adler2"
+  - "Rust"
+  - "LLVM"
+  - "RFC 1950"
+  - "separation logic"
+  - "formal verification"

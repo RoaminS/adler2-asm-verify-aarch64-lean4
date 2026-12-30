@@ -1,0 +1,20 @@
+obj_name = "adler2_ffi"
+namespace_prefix = "VcAdler2Asm"
+title = "oyvindln/adler2 v2.0.1 compiled AArch64 ELF machine code"
+build_script = "build_adler.sh"
+c_archives = ["build/libadler2_ffi.a"]
+hashed_inputs = [
+    "build_adler.sh",
+    "../../crate/Cargo.toml",
+    "../../crate/src/lib.rs",
+]
+license_header = [
+    "Machine code compiled from unmodified oyvindln/adler2 v2.0.1 (0BSD OR MIT OR Apache-2.0).",
+]
+
+[atoms]
+atoms_file = "VcAdler2Asm/Generated/Adler2Atoms.lean"
+prefix = "adler2"
+exports = ["adler2_compute_slice"]
+bind_strong_exports = false
+cone_only = true

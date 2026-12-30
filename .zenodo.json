@@ -1,0 +1,52 @@
+{
+  "title": "AArch64 Machine-Code Verification of Compiled Rust `adler2` v2.0.1 via DeepMind `asm-verify` in Lean 4",
+  "upload_type": "software",
+  "description": "Standalone downstream AArch64 machine-code verification in Lean 4 (v4.37.0, zero Mathlib) built on Google DeepMind's code-verification v0.6.0 / asm-verify v0.96.3 engine (commit 76067a45). Certifies the actual 740-byte checksum routine and 20-byte FFI wrapper compiled from unmodified oyvindln/adler2 v2.0.1 by rustc 1.98.1 / LLVM 22.1.8 (-O2 -C target-feature=-neon), eliminating rustc, LLVM, Charon, and Aeneas from the Trusted Computing Base. Proves five sealed theorems with zero sorry, zero warnings, and standard axioms only: exactness of LLVM's 32-bit Barrett modular reduction (0x80078071 mod 65521), exactness of LLVM's 64-bit magic division by 22208 (0x2f3754d76c7316df), end-to-end AAPCS64 AbiCallOk read-only memory safety and RFC 1950 functional correctness of the 15-block decompiled 740-byte adler32_slice atom via ProofLib V2, compositional guard and JUMP26 tail-call AbiCallOk linking of adler2_compute_slice, and zero-axiom Wikipedia and lowering-mutant checks alongside concrete memory non-vacuity witnesses.",
+  "creators": [
+    {
+      "name": "Kocupyr, Romain",
+      "orcid": "0009-0004-3798-8232"
+    }
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "keywords": [
+    "Lean 4",
+    "AArch64",
+    "binary verification",
+    "asm-verify",
+    "adler2",
+    "Rust",
+    "LLVM",
+    "RFC 1950",
+    "separation logic",
+    "formal verification"
+  ],
+  "version": "v1.0.0",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/oyvindln/adler2/tree/89a031a0f42eeff31c70dc598b398cbf31f1680f",
+      "relation": "documents",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/google-deepmind/code-verification/tree/76067a45825786c531918c8c0d7d53ee68f5d395/asm-verify",
+      "relation": "requires",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/RoaminS/adler2-aeneas-verified-lean4",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://datatracker.ietf.org/doc/html/rfc1950",
+      "relation": "cites",
+      "resource_type": "publication-technicalnote"
+    }
+  ]
+}
