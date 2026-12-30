@@ -1,5 +1,7 @@
 # Adler-32 from Rust to AArch64
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25813904.svg)](https://doi.org/10.5281/zenodo.25813904)
+
 This project studies the scalar implementation in
 [adler2 2.0.1](https://github.com/oyvindln/adler2/tree/89a031a0f42eeff31c70dc598b398cbf31f1680f).
 The companion repository [`adler2-aeneas-verified-lean4`](https://github.com/RoaminS/adler2-aeneas-verified-lean4) studies Rust MIR via Aeneas. This repository starts with the
